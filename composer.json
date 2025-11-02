@@ -1,0 +1,6 @@
+{
+    "name": "jayson/item-analyzer",
+    "require": {
+        "tecnickcom/tcpdf": "^6.10"
+    }
+}
